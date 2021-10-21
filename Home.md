@@ -1,9 +1,10 @@
 Welcome to the Group-3---2021 wiki!
 ##Introduction
 This is our agile project, our group is (no.3)
-Andre 
-Andrew
-noor
+
+1.Andre 
+2.Andrew
+3.Noor
 ##Stakeholder register
 <!DOCTYPE html>
 <html>

@@ -2,9 +2,7 @@ Welcome to the Group-3---2021 wiki!
 ##Introduction
 This is our agile project, our group is (no.3)
 
-1.Andre 
-2.Andrew
-3.Noor
+1.YunLong Jin 2.HangWei Tu 3. ZhenYu Weng
 
 ##Stakeholder register
 <!DOCTYPE html>

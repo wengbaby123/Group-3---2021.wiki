@@ -156,6 +156,8 @@ This is our agile project, our group is (no.3)
 </body>
 
 </html>
+ Gantt chart
+[![I6TQW6.png](https://z3.ax1x.com/2021/11/14/I6TQW6.png)](https://imgtu.com/i/I6TQW6)
  Risk register
 
 [![5j3kRA.png](https://z3.ax1x.com/2021/10/29/5j3kRA.png)](https://imgtu.com/i/5j3kRA)
